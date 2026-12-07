@@ -13,9 +13,10 @@ import tempfile
 # The forecast, in three parts so each ingredient is visible:
 # a dated scene, a number that makes the chaos concrete, and a line
 # someone in the scene would actually say out loud.
-SCENE = "In March 2027 the bakery reprices bread three times before lunch"
-SPOKEN = "Pay now \u2014 it's cheaper than a minute ago."
-FORECAST = SCENE + ", and the queue laughs: '" + SPOKEN + "'"
+MONTH = "In May 2027"
+PRICE_JUMP = "a flat white costs $9 at breakfast and $11 by lunch"
+SHRUG = "The beans crossed two borders today."
+FORECAST = MONTH + " " + PRICE_JUMP + ", and the barista shrugs: '" + SHRUG + "'"
 
 MAX_CHARS = 140
 OUTPUT_PATH = "/output/entry.txt"
